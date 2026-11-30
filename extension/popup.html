@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Behance 视频保存</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="popup-boot.js"></script>
+</head>
+<body>
+  <header>
+    <img src="icon32.png" width="26" height="26" alt="">
+    <strong>Behance 视频保存</strong>
+    <button type="button" class="quiet" id="rescan">重新读取</button>
+  </header>
+  <main>
+    <h1 id="title">当前作品</h1>
+    <p id="scan-state" role="status">正在打开插件…</p>
+    <div id="sources" hidden>
+      <div id="film-field" hidden>
+        <label for="source">选择影片</label>
+        <select id="source"></select>
+      </div>
+      <div class="controls">
+        <div id="quality-field">
+          <label for="quality" id="quality-label">保存画质</label>
+          <select id="quality" aria-labelledby="quality-label"></select>
+          <span id="fixed-quality" hidden></span>
+        </div>
+        <button type="button" id="save" class="save" disabled>保存视频</button>
+      </div>
+      <div id="external-link" hidden>
+        <button type="button" id="copy-link" class="quiet" aria-describedby="copy-note"></button>
+        <p id="copy-note" role="status"></p>
+      </div>
+    </div>
+    <p id="tip" hidden>在作品页播放几秒，再点击「重新读取」。</p>
+    <div id="players"></div>
+    <div id="diagnostics" hidden>
+      <button type="button" class="quiet" id="copy-info">复制识别信息</button>
+      <p id="info-status" role="status"></p>
+      <textarea id="info-text" aria-label="识别信息" rows="5" readonly hidden></textarea>
+    </div>
+  </main>
+  <section id="jobs" aria-labelledby="job-heading" hidden>
+    <h2 id="job-heading">下载进度</h2>
+    <p id="job-text" role="status"></p>
+    <progress id="meter" max="100" aria-label="下载进度" hidden></progress>
+    <div class="actions">
+      <button type="button" id="cancel" class="secondary" hidden>取消下载</button>
+      <button type="button" id="show" class="secondary" hidden>在文件夹中显示</button>
+      <button type="button" id="permit" class="secondary" hidden>允许访问并重试</button>
+    </div>
+  </section>
+</body>
+</html>

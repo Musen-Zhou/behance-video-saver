@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Behance 视频保存",
+  "version": "1.5.1",
+  "description": "在 Behance 或 Vimeo 的视频上选择画质，按浏览器的下载设置保存到本机。",
+  "minimum_chrome_version": "120",
+  "permissions": ["activeTab", "scripting", "downloads", "offscreen", "storage"],
+  "host_permissions": [
+    "https://*.behance.net/*",
+    "https://*.vimeo.com/*",
+    "https://*.vimeocdn.com/*",
+    "https://www-ccv.adobe.io/*",
+    "https://cdn-prod-ccv.adobe.com/*"
+  ],
+  "optional_host_permissions": ["https://*/*"],
+  "content_scripts": [{
+    "matches": ["https://*.behance.net/*", "https://*.vimeo.com/*"],
+    "js": ["identity.js", "adobe-core.js", "vimeo-core.js", "overlay.js"],
+    "run_at": "document_idle"
+  }],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "读取此页视频", "default_popup": "popup.html"},
+  "icons": {"16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png"}
+}

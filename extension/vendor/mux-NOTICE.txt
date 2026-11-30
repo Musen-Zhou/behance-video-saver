@@ -1,0 +1,16 @@
+mux.js 6.3.0, MP4 browser build
+Copyright Brightcove, Inc.
+License: Apache License 2.0 (mux-LICENSE.txt).
+
+Upstream project and release:
+https://github.com/videojs/mux.js/tree/v6.3.0
+
+mux-mp4.min.js is the unmodified versioned browser distribution:
+https://cdnjs.cloudflare.com/ajax/libs/mux.js/6.3.0/mux-mp4.min.js
+https://github.com/cdnjs/cdnjs/blob/master/ajax/libs/mux.js/6.3.0/mux-mp4.min.js
+Git blob SHA-1: b1ad8351e04697ec3fa6e96f0edf58e22934f3ed
+File SHA-256: 2c01f04954bf67cfa0bf2294ff82e34df8f9749958a0fe5e5782e46f8be71e87
+
+mux-LICENSE.txt is the unmodified license from the upstream release:
+https://github.com/videojs/mux.js/blob/v6.3.0/LICENSE
+Git blob SHA-1: cd4596f2658c9150a5f59eb807900ab962caff82
